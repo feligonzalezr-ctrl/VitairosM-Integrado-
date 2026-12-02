@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+build/
+/captures
+.DS_Store
+# Bases de datos H2 de los microservicios y compilados de Maven
+backend/*/data/
+backend/*/target/
+# OJO: la pauta pide entregar el .jks y keystore.properties, por eso NO se ignoran
+# Archivos privados de firma Android
+keystore.properties
+keystore/
+*.jks
+*.keystore

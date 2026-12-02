@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/backend.iml" filepath="$PROJECT_DIR$/.idea/backend.iml" />
+      <module fileurl="file://$PROJECT_DIR$/checkins-service/checkins-service.iml" filepath="$PROJECT_DIR$/checkins-service/checkins-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/citas-service/citas-service.iml" filepath="$PROJECT_DIR$/citas-service/citas-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/usuarios-service/usuarios-service.iml" filepath="$PROJECT_DIR$/usuarios-service/usuarios-service.iml" />
+    </modules>
+  </component>
+</project>
